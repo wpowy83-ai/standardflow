@@ -1726,7 +1726,7 @@
 <script>(function(){
 var C={"src": "standardflow", "busy": ["#cookie-banner"], "items": [{"name": "MVPLab", "url": "https://www.mvplab.app.br/", "letter": "M", "mark": "linear-gradient(135deg,#7c3aed,#3b82f6)", "markFg": "#fff", "line": "Seu MVP em 7 dias: app, site ou sistema para validar a sua ideia.", "id": "mvplab"}, {"name": "HFB", "url": "https://www.certifiquepbqph.com.br/", "letter": "H", "mark": "#0b0b0b", "markFg": "#C8B89A", "line": "Certificação PBQP-H para construtoras que trabalham com a Caixa.", "id": "hfb"}, {"name": "Ca.Sa.Fe", "url": "https://www.casafe.app.br/", "letter": "C", "mark": "#2D3B28", "markFg": "#E8C97A", "line": "Arquitetura e geobiologia para ambientes mais saudáveis.", "id": "casafe"}]},KEY='xp-fechado',t0=Date.now(),MIN=8000,want=false,shown=false,el,timer;
 try{if(sessionStorage.getItem(KEY))return;}catch(e){}
-function vis(n){if(!n)return false;var s=getComputedStyle(n);if(s.display==='none'||s.visibility==='hidden'||+s.opacity<.05)return false;
+function vis(n){if(!n)return false;var s=getComputedStyle(n);var o=parseFloat(s.opacity);if(s.display==='none'||s.visibility==='hidden'||o<.05)return false;
 var r=n.getBoundingClientRect();return r.width>0&&r.height>0&&r.top<innerHeight-1&&r.bottom>0;}
 function busy(){for(var i=0;i<C.busy.length;i++){var l=document.querySelectorAll(C.busy[i]);for(var j=0;j<l.length;j++)if(vis(l[j]))return true;}
 return /hidden/.test(document.body.style.overflow||'');}
