@@ -1720,5 +1720,39 @@
             }
         });
     </script>
+
+<!-- DIVULGACAO-CRUZADA:INICIO (card com os outros sites; remover este bloco desliga) -->
+<style>.xp{--xp-bg:#ffffff;--xp-fg:#1a1a1a;--xp-muted:#555b66;--xp-line:#e6e8ef;--xp-acc:#5a67d8;--xp-hov:#f5f7fa;--xp-r:12px;--xp-ir:8px;--xp-font:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--xp-kfont:inherit;--xp-kt:uppercase;--xp-sh:0 18px 50px rgba(26,26,26,.18)}.xp{position:fixed;left:24px;bottom:24px;z-index:1002;width:344px;max-width:calc(100vw - 24px);box-sizing:border-box;background:var(--xp-bg);color:var(--xp-fg);border:1px solid var(--xp-line);border-radius:var(--xp-r);box-shadow:var(--xp-sh);font-family:var(--xp-font);padding:16px 16px 10px;opacity:0;transform:translateY(16px);transition:opacity .3s ease,transform .3s ease;pointer-events:none}.xp.xp-in{opacity:1;transform:none;pointer-events:auto}.xp *{box-sizing:border-box}.xp-k{margin:0 40px 8px 4px;font:600 .72rem/1.2 var(--xp-kfont);letter-spacing:.14em;text-transform:var(--xp-kt);color:var(--xp-acc)}.xp-x{position:absolute;top:8px;right:8px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;color:var(--xp-muted);font:400 22px/1 system-ui,sans-serif;cursor:pointer}.xp-x:hover,.xp-x:focus-visible{background:var(--xp-hov);color:var(--xp-fg)}.xp ul{list-style:none;margin:0;padding:0}.xp li+li{border-top:1px solid var(--xp-line)}.xp a{display:flex;align-items:center;gap:12px;padding:10px 4px;border-radius:var(--xp-ir);color:inherit;text-decoration:none}.xp a:hover,.xp a:focus-visible{background:var(--xp-hov)}.xp-m{flex:0 0 36px;height:36px;border-radius:var(--xp-ir);display:flex;align-items:center;justify-content:center;font:700 15px/1 system-ui,sans-serif;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}.xp-b{flex:1;min-width:0}.xp-b b{display:block;font-size:.92rem;font-weight:600;line-height:1.25}.xp-b small{display:block;margin-top:2px;font-size:.78rem;line-height:1.4;color:var(--xp-muted)}.xp-a{flex:0 0 auto;color:var(--xp-acc);font-size:1rem;transition:transform .2s}.xp a:hover .xp-a{transform:translateX(3px)}.xp :focus-visible{outline:2px solid var(--xp-acc);outline-offset:2px}@media (max-width:600px){.xp{left:12px;right:12px;bottom:12px;width:auto;max-width:none;padding:14px 12px 8px}}@media (prefers-reduced-motion:reduce){.xp,.xp-a{transition:none}}</style>
+<script>(function(){
+var C={"src": "standardflow", "busy": ["#cookie-banner"], "items": [{"name": "MVPLab", "url": "https://www.mvplab.app.br/", "letter": "M", "mark": "linear-gradient(135deg,#7c3aed,#3b82f6)", "markFg": "#fff", "line": "Seu MVP em 7 dias: app, site ou sistema para validar a sua ideia.", "id": "mvplab"}, {"name": "HFB", "url": "https://www.certifiquepbqph.com.br/", "letter": "H", "mark": "#0b0b0b", "markFg": "#C8B89A", "line": "Certificação PBQP-H para construtoras que trabalham com a Caixa.", "id": "hfb"}, {"name": "Ca.Sa.Fe", "url": "https://www.casafe.app.br/", "letter": "C", "mark": "#2D3B28", "markFg": "#E8C97A", "line": "Arquitetura e geobiologia para ambientes mais saudáveis.", "id": "casafe"}]},KEY='xp-fechado',t0=Date.now(),MIN=8000,want=false,shown=false,el,timer;
+try{if(sessionStorage.getItem(KEY))return;}catch(e){}
+function vis(n){if(!n)return false;var s=getComputedStyle(n);if(s.display==='none'||s.visibility==='hidden'||+s.opacity<.05)return false;
+var r=n.getBoundingClientRect();return r.width>0&&r.height>0&&r.top<innerHeight-1&&r.bottom>0;}
+function busy(){for(var i=0;i<C.busy.length;i++){var l=document.querySelectorAll(C.busy[i]);for(var j=0;j<l.length;j++)if(vis(l[j]))return true;}
+return /hidden/.test(document.body.style.overflow||'');}
+function ev(n,d){try{if(typeof window.gtag==='function')window.gtag('event',n,d);}catch(e){}}
+function build(){el=document.createElement('aside');el.className='xp';el.setAttribute('role','dialog');el.setAttribute('aria-modal','false');
+el.setAttribute('aria-labelledby','xp-t');var h='<button class="xp-x" type="button" aria-label="Fechar">&times;</button><p class="xp-k" id="xp-t">Conhe&ccedil;a tamb&eacute;m</p><ul>';
+C.items.forEach(function(b){var u=b.url+'?utm_source='+C.src+'&utm_medium=referral&utm_campaign=divulgacao-cruzada';
+h+='<li><a href="'+u+'" target="_blank" rel="noopener" data-xp="'+b.id+'"><span class="xp-m" aria-hidden="true" style="background:'+b.mark+';color:'+b.markFg+'">'+b.letter+
+'</span><span class="xp-b"><b>'+b.name+'</b><small>'+b.line+'</small></span><span class="xp-a" aria-hidden="true">&rarr;</span></a></li>';});
+el.innerHTML=h+'</ul>';document.body.appendChild(el);
+el.querySelector('.xp-x').addEventListener('click',close);
+el.addEventListener('click',function(e){var a=e.target.closest('a[data-xp]');if(a){ev('divulgacao_cruzada_clique',{destino:a.getAttribute('data-xp')});setTimeout(close,150);}});}
+function remember(){try{sessionStorage.setItem(KEY,'1');}catch(e){}}
+function tryShow(){if(shown||!want)return;if(Date.now()-t0<MIN||busy())return;shown=true;clearInterval(timer);stop();build();
+requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('xp-in');});});ev('divulgacao_cruzada_exibida',{origem:C.src});}
+function close(){remember();if(!el)return;el.classList.remove('xp-in');document.removeEventListener('keydown',esc);setTimeout(function(){if(el&&el.parentNode)el.parentNode.removeChild(el);},350);}
+function esc(e){if(e.key==='Escape')close();}
+function trig(){if(want)return;want=true;tryShow();if(!shown)timer=setInterval(tryShow,1500);}
+var tk=false;function onScroll(){if(tk)return;tk=true;requestAnimationFrame(function(){tk=false;var d=document.documentElement;
+if((scrollY+innerHeight)/Math.max(d.scrollHeight,1)>=.5)trig();});}
+function onOut(e){if(!e.relatedTarget&&e.clientY<=0)trig();}
+function stop(){removeEventListener('scroll',onScroll);document.removeEventListener('mouseout',onOut);}
+addEventListener('scroll',onScroll,{passive:true});
+if(matchMedia('(hover:hover) and (pointer:fine)').matches)document.addEventListener('mouseout',onOut);
+document.addEventListener('keydown',esc);
+})();</script>
+<!-- DIVULGACAO-CRUZADA:FIM -->
 </body>
 </html>
